@@ -1,3 +1,9 @@
-Bienvenido a la wiki de wichat_es1c!
+# 🎆 wichat_es1c Wiki
 
-En esta página, podrás encontrar las diferentes actas de las reuniones realizadas por el equipo de desarrollo del proyecto.
+**Bienvenido a la wiki de wichat_es1c!**
+
+En esta página podrás encontrar las diferentes actas de las reuniones realizadas por el equipo de desarrollo del proyecto.
+
+## 📋 Actas
+- [28 enero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-28%E2%80%9001%E2%80%902025) · Presencial en el aula
+- [04 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-04%E2%80%9002%E2%80%902025) · Presencial en el aula
