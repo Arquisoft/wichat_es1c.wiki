@@ -2,10 +2,14 @@
 
 **Bienvenido a la wiki de wichat_es1c!**
 
-En esta página podrás encontrar las diferentes actas de las reuniones realizadas por el equipo de desarrollo, así como las [decisiones arquitectónicas](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8C-Decisiones-arquitect%C3%B3nicas) realizadas a lo largo del proyecto.
+En esta página podrás encontrar las diferentes actas de las reuniones realizadas por el equipo de desarrollo, así como las decisiones arquitectónicas realizadas a lo largo del proyecto.
 
 ## 📋 Actas
 - [28 enero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-28%E2%80%9001%E2%80%902025) · Presencial en el aula
 - [04 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-04%E2%80%9002%E2%80%902025) · Presencial en el aula
 - [11 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-11%E2%80%9002%E2%80%902025) · Presencial en el aula
 - [18 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-18%E2%80%9002%E2%80%902025) · Presencial en el aula
+
+## 📌 Decisiones tomadas
+* **28-01-25** : Crear una rama `develop` en el repositorio, y una adicional por cada desarrollador.
+* **11-02-25** : Emplear **JavaScript** como lenguaje de programación principal, en conjunto con **React** para el front-end y **node.js** para el back-end.
