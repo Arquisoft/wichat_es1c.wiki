@@ -1,6 +1,6 @@
 # 🎆 wichat_es1c Wiki
 
-**Bienvenido a la wiki de wichat_es1c!**
+**¡Bienvenido a la wiki de wichat_es1c!**
 
 En esta página podrás encontrar las diferentes actas de las reuniones realizadas por el equipo de desarrollo, así como las decisiones arquitectónicas realizadas a lo largo del proyecto.
 
