@@ -11,6 +11,7 @@ En esta página podrás encontrar las diferentes actas de las reuniones realizad
 - [18 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-18%E2%80%9002%E2%80%902025) · Presencial en el aula
 - [24 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-24%E2%80%9002%E2%80%902025) · Online
 - [25 febrero 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-25%E2%80%9002%E2%80%902025) · Presencial en el aula
+- [10 marzo 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-10%E2%80%9003%E2%80%902025) · Online
 
 
 ## 📌 Decisiones tomadas
