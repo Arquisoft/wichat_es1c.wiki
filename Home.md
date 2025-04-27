@@ -17,6 +17,7 @@ En esta página podrás encontrar las diferentes actas de las reuniones realizad
 - [25 marzo 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-25%E2%80%9003%E2%80%902025) · Presencial en el aula
 - [08 abril 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-08%E2%80%9004%E2%80%902025) · Presencial en el aula
 - [22 abril 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-22%E2%80%9004%E2%80%902025) · Presencial en el aula
+- [27 abril 2025](https://github.com/Arquisoft/wichat_es1c/wiki/%F0%9F%93%8B-Acta-27%E2%80%9004%E2%80%902025) · Online
 
 ## 📌 Decisiones tomadas
 * **28-01-25** : Crear una rama `develop` en el repositorio, y una adicional por cada desarrollador.
