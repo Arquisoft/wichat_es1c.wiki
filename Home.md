@@ -24,3 +24,4 @@ En esta página podrás encontrar las diferentes actas de las reuniones realizad
 * **11-02-25** : Emplear **JavaScript** como lenguaje de programación principal, en conjunto con **React** para el front-end y **node.js** para el back-end.
 * **25-02-25** : Afrontar una **arquitectura de microservicios**, por comodidad y mantenibilidad.
 * **10-03-25** : Delegar la generación de preguntas a un servicio automatizado que se ejecute en horas de inactividad, con el objetivo de reducir tiempos de espera.
+* **10-03-25** : Cuando en el juego se está respondiendo a una pregunta, el backend debe de ir preparando la siguiente pregunta para cuando se haga el cambio de pregunta este la siguiente preparada y no se produzca delay.
